@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Проекты // Goblin-Inc</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">&gt;_</span>
+        <span>Goblin-Inc</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
+        <a class="active" href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
+        <a href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
+        <a href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
+          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="page-header">
+      <h1 data-ru="Все проекты (31)" data-en="All Projects (31)">Все проекты (31)</h1>
+      <p data-ru="Сверху — главные флагманские проекты со скриншотами (кликай по картинке, чтобы приблизить), ниже — компактный полный каталог всех репозиториев с фильтрами." data-en="Top: flagship projects with clickable screenshots (click to zoom). Below: compact directory of all repositories with instant filtering.">
+        Сверху — главные флагманские проекты со скриншотами (кликай по картинке, чтобы приблизить), ниже — компактный полный каталог всех репозиториев с фильтрами.
+      </p>
+    </header>
+
+    <div class="filter-bar">
+      <div class="filter-pills">
+        <button class="pill-btn active" data-cat="all" data-ru="Все (31)" data-en="All (31)">Все (31)</button>
+        <button class="pill-btn" data-cat="systems" data-ru="C++ / Rust" data-en="C++ / Rust">C++ / Rust</button>
+        <button class="pill-btn" data-cat="ai" data-ru="AI & DevTools" data-en="AI & DevTools">AI &amp; DevTools</button>
+        <button class="pill-btn" data-cat="desktop" data-ru="Desktop & Web" data-en="Desktop & Web">Desktop &amp; Web</button>
+        <button class="pill-btn" data-cat="cybersec" data-ru="КБ & Linux" data-en="Security & Linux">КБ &amp; Linux</button>
+        <button class="pill-btn" data-cat="minecraft" data-ru="Minecraft Forge" data-en="Minecraft Forge">Minecraft Forge</button>
+      </div>
+      <input id="projSearch" class="search-input" type="text" data-ru-placeholder="Поиск по названию или стеку..." data-en-placeholder="Filter by name or stack..." placeholder="Поиск по названию или стеку..." />
+    </div>
+
+    <section class="section" style="padding-top: 4px; padding-bottom: 24px;">
+      <div class="section-title">
+        <h2 data-ru="Витрина со скриншотами" data-en="Visual Showcase">Витрина со скриншотами</h2>
+        <span id="shotCount" class="muted" style="font-family: var(--mono); font-size: 12px;"></span>
+      </div>
+      <div id="visualGrid" class="cards-grid"></div>
+    </section>
+
+    <section class="section" style="padding-top: 12px;">
+      <div class="section-title">
+        <h2 data-ru="Компактный каталог остальных проектов" data-en="Compact Directory of Other Projects">Компактный каталог остальных проектов</h2>
+        <span id="compactCount" class="muted" style="font-family: var(--mono); font-size: 12px;"></span>
+      </div>
+      <div id="compactGrid" class="compact-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Goblin-Inc</span>
+      <div class="footer-links">
+        <a data-link="github" target="_blank" rel="noopener">GitHub</a>
+        <a data-link="tgDirect" target="_blank" rel="noopener">@FxtTUNE</a>
+        <a data-link="email">onosov.ferg@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script>
+    let activeCat = "all";
+    const searchEl = document.getElementById("projSearch");
+    const visualGrid = document.getElementById("visualGrid");
+    const compactGrid = document.getElementById("compactGrid");
+    const shotCount = document.getElementById("shotCount");
+    const compactCount = document.getElementById("compactCount");
+
+    function renderProjects() {
+      const q = (searchEl.value || "").trim().toLowerCase();
+      const filtered = PROJECTS.filter((p) => {
+        const matchCat = activeCat === "all" || p.category === activeCat;
+        const hay = `${p.name} ${p.stack.join(" ")} ${p.ru} ${p.en}`.toLowerCase();
+        return matchCat && (!q || hay.includes(q));
+      });
+
+      const withImages = filtered.filter((p) => p.image);
+      const compactList = filtered.filter((p) => !p.image);
+
+      shotCount.textContent = `${withImages.length} projects`;
+      compactCount.textContent = `${compactList.length} projects`;
+
+      visualGrid.innerHTML = withImages.map((p) => `
+        <article class="card">
+          <div class="card-shot" onclick="openLightbox('${p.image}')">
+            <img src="${p.image}" alt="${p.name}" loading="lazy" />
+            <span class="shot-hint">🔍 ZOOM</span>
+          </div>
+          <div class="card-top">
+            <div class="card-title"><span>${p.icon}</span> ${p.name}</div>
+            ${p.featured ? `<span class="tag amber">FLAGSHIP</span>` : ""}
+          </div>
+          <p class="card-desc">${p[currentLang]}</p>
+          <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
+          <div class="card-footer">
+            <span class="muted">${p.category.toUpperCase()}</span>
+            <a class="link-arrow" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+      `).join("");
+
+      compactGrid.innerHTML = compactList.map((p) => `
+        <a class="compact-row" href="${p.repo}" target="_blank" rel="noopener">
+          <div class="compact-head">
+            <span class="compact-name">${p.icon} ${p.name}</span>
+            <span class="link-arrow" style="font-family:var(--mono);font-size:11px;">↗</span>
+          </div>
+          <div class="compact-desc">${p[currentLang]}</div>
+          <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
+        </a>
+      `).join("");
+    }
+
+    document.querySelectorAll(".pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCat = btn.dataset.cat;
+        renderProjects();
+      });
+    });
+
+    searchEl.addEventListener("input", renderProjects);
+    window.onLangChange = renderProjects;
+    document.addEventListener("DOMContentLoaded", renderProjects);
+  </script>
+</body>
+</html>

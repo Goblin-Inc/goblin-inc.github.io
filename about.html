@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О себе и Стек // Goblin-Inc</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">&gt;_</span>
+        <span>Goblin-Inc</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
+        <a href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
+        <a class="active" href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
+        <a href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
+          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="page-header">
+      <h1 data-ru="О себе и мой стек" data-en="About Me & Tech Stack">О себе и мой стек</h1>
+      <p data-ru="Занимаюсь разработкой более 2 лет. Люблю стык системного Linux-программирования, быстрых десктопных интерфейсов, прикладной кибербезопасности и AI-инструментов." data-en="Coding actively for 2+ years at the intersection of Linux systems programming, fast desktop UIs, practical cybersecurity, and AI developer tooling.">
+        Занимаюсь разработкой более 2 лет. Люблю стык системного Linux-программирования, быстрых десктопных интерфейсов, прикладной кибербезопасности и AI-инструментов.
+      </p>
+    </header>
+
+    <section class="section" style="padding-top: 8px;">
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-title">👨‍💻 <span data-ru="Кто я" data-en="Who I Am">Кто я</span></div>
+          <p class="card-desc" data-ru="Меня зовут Олег (Goblin-Inc). Я проектирую и довожу до релиза полноценные инструменты, которыми пользуюсь сам каждый день: собственный GPU-терминал, браузер, оверлей-поисковик, OCR-переводчик, КБ-аудиторы и серверные RPG-моды." data-en="I'm Oleg (Goblin-Inc). I design and ship complete tools I actually use daily: a custom GPU terminal emulator, minimalist browser, instant image overlay, Rust OCR translator, security auditors, and multiplayer RPG mods.">
+            Меня зовут Олег (Goblin-Inc). Я проектирую и довожу до релиза полноценные инструменты, которыми пользуюсь сам каждый день: собственный GPU-терминал, браузер, оверлей-поисковик, OCR-переводчик, КБ-аудиторы и серверные RPG-моды.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-title">🐧 <span data-ru="Рабочая среда" data-en="Daily Environment">Рабочая среда</span></div>
+          <p class="card-desc" data-ru="Живу в Linux: Arch Linux (Hyprland / Omarchy) на основном ПК и Debian/Parrot OS с Niri (Wayland) на ноутбуке. Свой кастомный Kitty, Fuzzel, IPC-демоны, systemd-сервисы и скрипты автоматизации." data-en="Daily Linux driver: Arch Linux (Hyprland) on desktop and Debian/Parrot OS with Niri (Wayland) on laptop — powered by custom Kitty, Fuzzel applets, IPC daemons, and systemd services.">
+            Живу в Linux: Arch Linux (Hyprland / Omarchy) на основном ПК и Debian/Parrot OS с Niri (Wayland) на ноутбуке. Свой кастомный Kitty, Fuzzel, IPC-демоны, systemd-сервисы и скрипты автоматизации.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="section-title">
+        <h2 data-ru="Технический стек" data-en="Technical Stack">Технический стек</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-title">⚙️ <span data-ru="Языки" data-en="Languages">Языки</span></div>
+          <div class="tags">
+            <span class="tag amber">Python 3.10+</span>
+            <span class="tag teal">C++17</span>
+            <span class="tag teal">Rust</span>
+            <span class="tag amber">Java 17</span>
+            <span class="tag">Bash</span>
+            <span class="tag">JS / HTML / CSS</span>
+          </div>
+          <p class="card-desc" data-ru="Умею комбинировать языки в одном продукте: например, PyQt6 + нативная библиотека C++17 через ctypes или Rust-бэкенд + лёгкий веб-интерфейс." data-en="Comfortable blending languages in one product — e.g. PyQt6 + native C++17 shared libraries via ctypes, or Rust backends with lightweight UIs.">
+            Умею комбинировать языки в одном продукте: например, PyQt6 + нативная библиотека C++17 через ctypes или Rust-бэкенд + лёгкий веб-интерфейс.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-title">🎨 <span data-ru="Десктоп и UI" data-en="Desktop & UI">Десктоп и UI</span></div>
+          <div class="tags">
+            <span class="tag rose">PySide6 / PyQt6</span>
+            <span class="tag rose">QtWebEngine</span>
+            <span class="tag teal">Dear ImGui + OpenGL 3</span>
+            <span class="tag teal">Tauri v2</span>
+            <span class="tag">GLFW 3.4</span>
+            <span class="tag">QSS / Canvas</span>
+          </div>
+          <p class="card-desc" data-ru="От безрамочных оверлеев и кастомных стилей QSS до GPU-рендеринга на OpenGL 3 и интерактивных Canvas-дашбордов." data-en="From frameless overlays and custom QSS themes to OpenGL 3 GPU rendering and interactive Canvas dashboards.">
+            От безрамочных оверлеев и кастомных стилей QSS до GPU-рендеринга на OpenGL 3 и интерактивных Canvas-дашбордов.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-title">🛡️ <span data-ru="Системы, Сеть и КБ" data-en="Systems, Network & Security">Системы, Сеть и КБ</span></div>
+          <div class="tags">
+            <span class="tag teal">POSIX PTY / VT100</span>
+            <span class="tag teal">Wayland / X11</span>
+            <span class="tag teal">Bubblewrap</span>
+            <span class="tag amber">FastAPI / WebSockets</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Scapy / ARP / TCP</span>
+            <span class="tag">dpkg / pacman</span>
+          </div>
+          <p class="card-desc" data-ru="Сетевой аудит, песочницы на namespaces, парсинг терминальных протоколов, асинхронные сервисы, боты на aiogram 3 и сборка .deb-пакетов." data-en="Network auditing, namespace sandboxes, terminal protocol parsing, async services, aiogram 3 bots, and Linux packaging.">
+            Сетевой аудит, песочницы на namespaces, парсинг терминальных протоколов, асинхронные сервисы, боты на aiogram 3 и сборка .deb-пакетов.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-title">🧠 <span data-ru="AI и Моддинг" data-en="AI & Game Modding">AI и Моддинг</span></div>
+          <div class="tags">
+            <span class="tag rose">Ollama / Local LLMs</span>
+            <span class="tag rose">Prompt Engineering</span>
+            <span class="tag rose">Tesseract OCR</span>
+            <span class="tag amber">Minecraft Forge 1.20.1</span>
+            <span class="tag amber">Gradle</span>
+          </div>
+          <p class="card-desc" data-ru="Локальные LLM-пайплайны, компиляторы промптов, мультимодальные боты, а также клиент-серверные и pure server-side моды под Forge." data-en="Local LLM pipelines, prompt compilers, multimodal bots, plus full client-server and server-side Minecraft Forge mods.">
+            Локальные LLM-пайплайны, компиляторы промптов, мультимодальные боты, а также клиент-серверные и pure server-side моды под Forge.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Goblin-Inc</span>
+      <div class="footer-links">
+        <a data-link="github" target="_blank" rel="noopener">GitHub</a>
+        <a data-link="tgDirect" target="_blank" rel="noopener">@FxtTUNE</a>
+        <a data-link="email">onosov.ferg@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

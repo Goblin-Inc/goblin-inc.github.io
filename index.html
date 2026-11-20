@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goblin-Inc // Systems, Desktop &amp; AI Developer</title>
+  <meta name="description" content="Goblin-Inc (Oleg) — Linux, Python, C++17, Rust & Java developer. Native-hybrid desktop apps, GPU terminal emulator, AI DevTools, security auditors & Forge mods." />
+  <meta property="og:title" content="Goblin-Inc // Developer Portfolio" />
+  <meta property="og:description" content="31 engineering projects: PromptForge, Gob-Inc-shell (C++17 OpenGL3), Screen Overlay Translator (Rust), FaSI, SlateBrow, NetPulse & more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://goblin-inc.github.io/" />
+  <meta property="og:image" content="https://goblin-inc.github.io/assets/screenshots/promptforge_preview.png" />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">&gt;_</span>
+        <span>Goblin-Inc</span>
+      </a>
+      <div class="nav-links">
+        <a class="active" href="index.html" data-ru="Главная" data-en="Home">Главная</a>
+        <a href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
+        <a href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
+        <a href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
+          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span data-ru="Открыт к проектам и Middle-задачам" data-en="Open to projects & Middle engineering roles">Открыт к проектам и Middle-задачам</span>
+        </div>
+        <h1>
+          <span data-ru="Создаю быстрые " data-en="Building fast ">Создаю быстрые </span>
+          <span class="gradient-text" data-ru="системы, десктоп и AI-инструменты" data-en="systems, desktop & AI tools">системы, десктоп и AI-инструменты</span>
+        </h1>
+        <p class="hero-sub" data-ru="Разработчик под Linux (Arch / Wayland), Python, C++17, Rust и Java. Пишу нативно-гибридные приложения, эмуляторы терминалов, КБ-аудиторы, AI DevTools и клиент-серверные моды." data-en="Linux (Arch / Wayland), Python, C++17, Rust & Java developer. Crafting native-hybrid desktop apps, terminal emulators, security auditors, AI DevTools, and client-server mods.">
+          Разработчик под Linux (Arch / Wayland), Python, C++17, Rust и Java. Пишу нативно-гибридные приложения, эмуляторы терминалов, КБ-аудиторы, AI DevTools и клиент-серверные моды.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="projects.html" data-ru="🚀 Все 31 проект" data-en="🚀 All 31 Projects">🚀 Все 31 проект</a>
+          <a class="btn" data-link="github" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" data-link="tgDirect" target="_blank" rel="noopener">Telegram (@FxtTUNE)</a>
+        </div>
+      </div>
+
+      <div class="terminal-card">
+        <div class="term-bar">
+          <div class="term-dots"><i></i><i></i><i></i></div>
+          <span>goblin@arch — kitty (wayland)</span>
+        </div>
+        <div id="termBody" class="term-body"></div>
+        <div class="term-chips">
+          <button class="term-chip" data-cmd="whoami">whoami</button>
+          <button class="term-chip" data-cmd="stack">cat stack.txt</button>
+          <button class="term-chip" data-cmd="flagships">ls ./flagships</button>
+          <button class="term-chip" data-cmd="clear">clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">31</div>
+        <div class="stat-label" data-ru="Проектов в портфолио" data-en="Projects in Portfolio">Проектов в портфолио</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">2+</div>
+        <div class="stat-label" data-ru="Года активной разработки" data-en="Years of Active Coding">Года активной разработки</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5</div>
+        <div class="stat-label" data-ru="Языков: Python · C++ · Rust · Java · Bash" data-en="Languages: Python · C++ · Rust · Java · Bash">Языков: Python · C++ · Rust · Java · Bash</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">9</div>
+        <div class="stat-label" data-ru="Флагманов с живыми скриншотами" data-en="Flagships with Live Previews">Флагманов с живыми скриншотами</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2 data-ru="Флагманские проекты" data-en="Flagship Projects">Флагманские проекты</h2>
+        <a class="link-arrow" href="projects.html" data-ru="Смотреть весь каталог (31) →" data-en="Browse all 31 projects →">Смотреть весь каталог (31) →</a>
+      </div>
+      <div id="featuredGrid" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Goblin-Inc · Obsidian Forge / Studio Parchment</span>
+      <div class="footer-links">
+        <a data-link="github" target="_blank" rel="noopener">GitHub</a>
+        <a data-link="tgDirect" target="_blank" rel="noopener">@FxtTUNE</a>
+        <a data-link="email">onosov.ferg@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script>
+    const termBody = document.getElementById("termBody");
+    const TERM_OUTPUT = {
+      whoami: [
+        "Goblin-Inc (Oleg) — Systems, Desktop & AI Tooling Developer",
+        "OS: Arch Linux (Hyprland) / Parrot OS (Niri Wayland)",
+        "TG: @FxtTUNE  |  Email: onosov.ferg@gmail.com"
+      ],
+      stack: [
+        "Core:    Python 3.10+, C++17, Rust, Java 17, Bash",
+        "UI/GPU:  PyQt6 / PySide6, Dear ImGui + OpenGL 3, Tauri v2, Canvas",
+        "Net/AI:  FastAPI, WebSockets, aiogram 3, Ollama, Tesseract OCR, SQLite"
+      ],
+      flagships: [
+        "drwxr-xr-x  PromptForge/                (Python · PySide6 · Ollama)",
+        "drwxr-xr-x  Gob-Inc-shell/              (C++17 · OpenGL3 · PTY)",
+        "drwxr-xr-x  screen-overlay-translator/  (Rust · Tauri v2 · OCR)",
+        "drwxr-xr-x  FaSI/                       (PyQt6 · libfasi_core.so)",
+        "drwxr-xr-x  SlateBrow/                  (QtWebEngine · H.264/VA-API)"
+      ]
+    };
+
+    function runTermCmd(cmd) {
+      if (cmd === "clear") { termBody.innerHTML = ""; return; }
+      const p = document.createElement("div");
+      p.className = "term-line";
+      p.innerHTML = `<span class="term-prompt">goblin@arch</span>:<span class="term-violet">~</span>$ <span class="term-accent">${cmd}</span>`;
+      termBody.appendChild(p);
+      (TERM_OUTPUT[cmd] || []).forEach((line) => {
+        const d = document.createElement("div");
+        d.className = "term-line";
+        d.textContent = line;
+        termBody.appendChild(d);
+      });
+      termBody.scrollTop = termBody.scrollHeight;
+    }
+
+    document.querySelectorAll(".term-chip").forEach((b) => {
+      b.addEventListener("click", () => runTermCmd(b.dataset.cmd));
+    });
+
+    function renderFeatured() {
+      const grid = document.getElementById("featuredGrid");
+      const list = PROJECTS.filter((p) => p.featured).slice(0, 6);
+      grid.innerHTML = list.map((p) => `
+        <article class="card">
+          ${p.image ? `<div class="card-shot" onclick="openLightbox('${p.image}')"><img src="${p.image}" alt="${p.name}" loading="lazy" /><span class="shot-hint">🔍 ZOOM</span></div>` : ""}
+          <div class="card-top">
+            <div class="card-title"><span>${p.icon}</span> ${p.name}</div>
+          </div>
+          <p class="card-desc">${p[currentLang]}</p>
+          <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
+          <div class="card-footer">
+            <span class="muted">Goblin-Inc</span>
+            <a class="link-arrow" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    window.onLangChange = renderFeatured;
+    document.addEventListener("DOMContentLoaded", () => {
+      runTermCmd("whoami");
+      runTermCmd("flagships");
+      renderFeatured();
+    });
+  </script>
+</body>
+</html>
