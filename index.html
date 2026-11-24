@@ -50,7 +50,8 @@
           Разработчик под Linux (Arch / Wayland), Python, C++17, Rust и Java. Пишу нативно-гибридные приложения, эмуляторы терминалов, КБ-аудиторы, AI DevTools и клиент-серверные моды.
         </p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="projects.html" data-ru="🚀 Все 31 проект" data-en="🚀 All 31 Projects">🚀 Все 31 проект</a>
+          <a class="btn btn-primary" href="projects.html" data-ru="🚀 Все 32 проекта" data-en="🚀 All 32 Projects">🚀 Все 32 проекта</a>
+          <a class="btn" href="https://goblin-inc.github.io/Project-Atlas/" target="_blank" rel="noopener" data-ru="✦ Project Atlas Demo ↗" data-en="✦ Project Atlas Demo ↗">✦ Project Atlas Demo ↗</a>
           <a class="btn" data-link="github" target="_blank" rel="noopener">GitHub ↗</a>
           <a class="btn" data-link="tgDirect" target="_blank" rel="noopener">Telegram (@FxtTUNE)</a>
         </div>
@@ -73,7 +74,7 @@
 
     <section class="stats-grid">
       <div class="stat-card">
-        <div class="stat-num">31</div>
+        <div class="stat-num">32</div>
         <div class="stat-label" data-ru="Проектов в портфолио" data-en="Projects in Portfolio">Проектов в портфолио</div>
       </div>
       <div class="stat-card">
@@ -81,11 +82,11 @@
         <div class="stat-label" data-ru="Года активной разработки" data-en="Years of Active Coding">Года активной разработки</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">5</div>
-        <div class="stat-label" data-ru="Языков: Python · C++ · Rust · Java · Bash" data-en="Languages: Python · C++ · Rust · Java · Bash">Языков: Python · C++ · Rust · Java · Bash</div>
+        <div class="stat-num">6</div>
+        <div class="stat-label" data-ru="Языков: Python · C++ · Rust · JS · Java · Lua" data-en="Languages: Python · C++ · Rust · JS · Java · Lua">Языков: Python · C++ · Rust · JS · Java · Lua</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">9</div>
+        <div class="stat-num">10</div>
         <div class="stat-label" data-ru="Флагманов с живыми скриншотами" data-en="Flagships with Live Previews">Флагманов с живыми скриншотами</div>
       </div>
     </section>
@@ -93,7 +94,7 @@
     <section class="section">
       <div class="section-title">
         <h2 data-ru="Флагманские проекты" data-en="Flagship Projects">Флагманские проекты</h2>
-        <a class="link-arrow" href="projects.html" data-ru="Смотреть весь каталог (31) →" data-en="Browse all 31 projects →">Смотреть весь каталог (31) →</a>
+        <a class="link-arrow" href="projects.html" data-ru="Смотреть весь каталог (32) →" data-en="Browse all 32 projects →">Смотреть весь каталог (32) →</a>
       </div>
       <div id="featuredGrid" class="cards-grid"></div>
     </section>
@@ -125,11 +126,11 @@
         "Net/AI:  FastAPI, WebSockets, aiogram 3, Ollama, Tesseract OCR, SQLite"
       ],
       flagships: [
+        "drwxr-xr-x  Project-Atlas/              (JS · Canvas 60fps · Python)",
         "drwxr-xr-x  PromptForge/                (Python · PySide6 · Ollama)",
         "drwxr-xr-x  Gob-Inc-shell/              (C++17 · OpenGL3 · PTY)",
         "drwxr-xr-x  screen-overlay-translator/  (Rust · Tauri v2 · OCR)",
-        "drwxr-xr-x  FaSI/                       (PyQt6 · libfasi_core.so)",
-        "drwxr-xr-x  SlateBrow/                  (QtWebEngine · H.264/VA-API)"
+        "drwxr-xr-x  FaSI/                       (PyQt6 · libfasi_core.so)"
       ]
     };
 
@@ -164,7 +165,7 @@
           <p class="card-desc">${p[currentLang]}</p>
           <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
           <div class="card-footer">
-            <span class="muted">Goblin-Inc</span>
+            ${p.demo ? `<a class="link-arrow" href="${p.demo}" target="_blank" rel="noopener">🚀 Live Demo ↗</a>` : `<span class="muted">Goblin-Inc</span>`}
             <a class="link-arrow" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>

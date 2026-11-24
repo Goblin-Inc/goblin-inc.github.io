@@ -30,7 +30,7 @@
 
   <main class="container">
     <header class="page-header">
-      <h1 data-ru="Все проекты (31)" data-en="All Projects (31)">Все проекты (31)</h1>
+      <h1 data-ru="Все проекты (32)" data-en="All Projects (32)">Все проекты (32)</h1>
       <p data-ru="Сверху — главные флагманские проекты со скриншотами (кликай по картинке, чтобы приблизить), ниже — компактный полный каталог всех репозиториев с фильтрами." data-en="Top: flagship projects with clickable screenshots (click to zoom). Below: compact directory of all repositories with instant filtering.">
         Сверху — главные флагманские проекты со скриншотами (кликай по картинке, чтобы приблизить), ниже — компактный полный каталог всех репозиториев с фильтрами.
       </p>
@@ -38,7 +38,7 @@
 
     <div class="filter-bar">
       <div class="filter-pills">
-        <button class="pill-btn active" data-cat="all" data-ru="Все (31)" data-en="All (31)">Все (31)</button>
+        <button class="pill-btn active" data-cat="all" data-ru="Все (32)" data-en="All (32)">Все (32)</button>
         <button class="pill-btn" data-cat="systems" data-ru="C++ / Rust" data-en="C++ / Rust">C++ / Rust</button>
         <button class="pill-btn" data-cat="ai" data-ru="AI & DevTools" data-en="AI & DevTools">AI &amp; DevTools</button>
         <button class="pill-btn" data-cat="desktop" data-ru="Desktop & Web" data-en="Desktop & Web">Desktop &amp; Web</button>
@@ -112,7 +112,7 @@
           <p class="card-desc">${p[currentLang]}</p>
           <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
           <div class="card-footer">
-            <span class="muted">${p.category.toUpperCase()}</span>
+            ${p.demo ? `<a class="link-arrow" href="${p.demo}" target="_blank" rel="noopener">🚀 Live Demo ↗</a>` : `<span class="muted">${p.category.toUpperCase()}</span>`}
             <a class="link-arrow" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>

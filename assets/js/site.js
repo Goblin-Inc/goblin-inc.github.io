@@ -14,6 +14,19 @@ const SITE_LINKS = {
 const PROJECTS = [
   // --- FLAGSHIPS WITH SCREENSHOTS ---
   {
+    name: "Project Atlas",
+    icon: "✦",
+    category: "ai",
+    featured: true,
+    image: "assets/screenshots/project_atlas_preview.jpg",
+    repo: "https://github.com/Goblin-Inc/Project-Atlas",
+    demo: "https://goblin-inc.github.io/Project-Atlas/",
+    stack: ["JavaScript", "HTML5 Canvas", "Python CLI", "SVG Export"],
+    tagClass: "violet",
+    ru: "Интерактивная 60 FPS вселенная для исследования любого локального проекта или GitHub-репозитория: созвездия папок, золотые лучи зависимостей, 4 линзы (Blast Radius, Здоровье, Маршрут), Ctrl+K телепорт и EN/RU интерфейс.",
+    en: "Interactive 60 FPS constellation universe for exploring any local folder or GitHub repository: progressive folder expansion, golden dependency rays, 4 lenses (Blast Radius, Health, Route), Ctrl+K teleport & EN/RU UI.",
+  },
+  {
     name: "PromptForge",
     icon: "🛠️",
     category: "ai",
