@@ -20,6 +20,7 @@ const SITE_CONFIG = {
   screenshots: {
     "SecDeck": "assets/screenshots/secdeck_preview.png",
     "Project-Atlas": "assets/screenshots/project_atlas_preview.jpg",
+    "SubGuard": "assets/screenshots/subguard_preview.jpg",
     "PromptForge": "assets/screenshots/promptforge_preview.png",
     "Gob-Inc-shell": "assets/screenshots/gob_inc_shell_preview.png",
     "screen-overlay-translator": "assets/screenshots/sot_preview.png",
@@ -158,6 +159,15 @@ async function fetchGitHubRepos(forceRefresh = false) {
     localStorage.setItem(SITE_CONFIG.cacheKey, JSON.stringify({ ts: Date.now(), repos: cleaned }));
     return { repos: cleaned, fromCache: false };
   } catch (_) {
+    try {
+      const snap = await fetch("assets/data/repos.json", { cache: "no-cache" });
+      if (snap.ok) {
+        const list = await snap.json();
+        if (Array.isArray(list) && list.length) {
+          return { repos: list, fallback: true };
+        }
+      }
+    } catch (_) {}
     return { repos: SITE_CONFIG.fallbackRepos, fallback: true };
   }
 }
