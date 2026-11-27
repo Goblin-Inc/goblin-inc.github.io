@@ -8,66 +8,76 @@
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-mark">&gt;_</span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-square"></span>
         <span>Goblin-Inc</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav">
         <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
         <a class="active" href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
         <a href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
-        <a href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a href="approach.html" data-ru="Подход" data-en="Approach">Подход</a>
         <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
-        <div class="nav-actions">
-          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
-          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        <div class="nav-controls">
+          <button id="themeToggle" class="ctrl-btn" title="Toggle Theme">LIGHT</button>
+          <button id="langToggle" class="ctrl-btn" title="Switch Language">EN</button>
         </div>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main class="container">
     <header class="page-header">
-      <h1 data-ru="Все проекты (32)" data-en="All Projects (32)">Все проекты (32)</h1>
-      <p data-ru="Сверху — главные флагманские проекты со скриншотами (кликай по картинке, чтобы приблизить), ниже — компактный полный каталог всех репозиториев с фильтрами." data-en="Top: flagship projects with clickable screenshots (click to zoom). Below: compact directory of all repositories with instant filtering.">
-        Сверху — главные флагманские проекты со скриншотами (кликай по картинке, чтобы приблизить), ниже — компактный полный каталог всех репозиториев с фильтрами.
+      <div class="eyebrow">Live GitHub Index</div>
+      <h1 data-ru="Проекты и репозитории" data-en="Projects & Repositories">Проекты и репозитории</h1>
+      <p data-ru="Каталог автоматически синхронизируется с GitHub API — любой новый репозиторий появляется здесь без ручного редактирования сайта." data-en="This catalog syncs automatically with the GitHub API — every new public repository appears here with zero manual HTML edits.">
+        Каталог автоматически синхронизируется с GitHub API — любой новый репозиторий появляется здесь без ручного редактирования сайта.
       </p>
     </header>
 
-    <div class="filter-bar">
-      <div class="filter-pills">
-        <button class="pill-btn active" data-cat="all" data-ru="Все (32)" data-en="All (32)">Все (32)</button>
-        <button class="pill-btn" data-cat="systems" data-ru="C++ / Rust" data-en="C++ / Rust">C++ / Rust</button>
-        <button class="pill-btn" data-cat="ai" data-ru="AI & DevTools" data-en="AI & DevTools">AI &amp; DevTools</button>
-        <button class="pill-btn" data-cat="desktop" data-ru="Desktop & Web" data-en="Desktop & Web">Desktop &amp; Web</button>
-        <button class="pill-btn" data-cat="cybersec" data-ru="КБ & Linux" data-en="Security & Linux">КБ &amp; Linux</button>
-        <button class="pill-btn" data-cat="minecraft" data-ru="Minecraft Forge" data-en="Minecraft Forge">Minecraft Forge</button>
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">01 // Flagships</div>
+          <h2 data-ru="Главные проекты" data-en="Flagship Works">Главные проекты</h2>
+        </div>
+        <span id="syncStatus" class="section-meta">Syncing with GitHub...</span>
       </div>
-      <input id="projSearch" class="search-input" type="text" data-ru-placeholder="Поиск по названию или стеку..." data-en-placeholder="Filter by name or stack..." placeholder="Поиск по названию или стеку..." />
-    </div>
-
-    <section class="section" style="padding-top: 4px; padding-bottom: 24px;">
-      <div class="section-title">
-        <h2 data-ru="Витрина со скриншотами" data-en="Visual Showcase">Витрина со скриншотами</h2>
-        <span id="shotCount" class="muted" style="font-family: var(--mono); font-size: 12px;"></span>
-      </div>
-      <div id="visualGrid" class="cards-grid"></div>
+      <div id="flagshipGrid" class="flagship-grid"></div>
     </section>
 
-    <section class="section" style="padding-top: 12px;">
-      <div class="section-title">
-        <h2 data-ru="Компактный каталог остальных проектов" data-en="Compact Directory of Other Projects">Компактный каталог остальных проектов</h2>
-        <span id="compactCount" class="muted" style="font-family: var(--mono); font-size: 12px;"></span>
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">02 // Complete Archive</div>
+          <h2 data-ru="Все репозитории GitHub" data-en="All GitHub Repositories">Все репозитории GitHub</h2>
+        </div>
+        <button id="refreshBtn" class="ctrl-btn" data-ru="↻ Обновить из GitHub" data-en="↻ Refresh GitHub">↻ Обновить из GitHub</button>
       </div>
-      <div id="compactGrid" class="compact-grid"></div>
+
+      <div class="toolbar">
+        <input
+          id="searchInput"
+          class="search-input"
+          type="search"
+          placeholder="Поиск по названию, описанию или тегам..."
+          data-placeholder-ru="Поиск по названию, описанию или тегам..."
+          data-placeholder-en="Filter by name, description, or topic..."
+        />
+        <span id="resultCount" class="section-meta">—</span>
+      </div>
+
+      <div id="langFilters" class="filter-bar"></div>
+
+      <div id="repoList" class="repo-list"></div>
     </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
-      <span>© 2026 Goblin-Inc</span>
+      <span>© 2026 Goblin-Inc · Live GitHub Repository Index</span>
       <div class="footer-links">
         <a data-link="github" target="_blank" rel="noopener">GitHub</a>
         <a data-link="tgDirect" target="_blank" rel="noopener">@FxtTUNE</a>
@@ -78,70 +88,109 @@
 
   <script src="assets/js/site.js"></script>
   <script>
-    let activeCat = "all";
-    const searchEl = document.getElementById("projSearch");
-    const visualGrid = document.getElementById("visualGrid");
-    const compactGrid = document.getElementById("compactGrid");
-    const shotCount = document.getElementById("shotCount");
-    const compactCount = document.getElementById("compactCount");
+    let allRepos = [];
+    let activeLang = "ALL";
+    let query = "";
 
-    function renderProjects() {
-      const q = (searchEl.value || "").trim().toLowerCase();
-      const filtered = PROJECTS.filter((p) => {
-        const matchCat = activeCat === "all" || p.category === activeCat;
-        const hay = `${p.name} ${p.stack.join(" ")} ${p.ru} ${p.en}`.toLowerCase();
-        return matchCat && (!q || hay.includes(q));
+    function buildLangFilters() {
+      const counts = new Map();
+      for (const r of allRepos) {
+        const l = r.language || "Other";
+        counts.set(l, (counts.get(l) || 0) + 1);
+      }
+      const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+      const wrap = document.getElementById("langFilters");
+      const allLabel = window.GoblinSite.getLang() === "en" ? "ALL" : "ВСЕ";
+      const items = [["ALL", allRepos.length], ...sorted];
+      wrap.innerHTML = items.map(([lang, cnt]) => {
+        const label = lang === "ALL" ? allLabel : lang;
+        const cls = activeLang === lang ? "filter-btn active" : "filter-btn";
+        return `<button class="${cls}" data-lang="${window.GoblinSite.escapeHtml(lang)}">${window.GoblinSite.escapeHtml(label)} (${cnt})</button>`;
+      }).join("");
+
+      wrap.querySelectorAll("button").forEach((b) => {
+        b.addEventListener("click", () => {
+          activeLang = b.dataset.lang;
+          buildLangFilters();
+          renderArchive();
+        });
       });
-
-      const withImages = filtered.filter((p) => p.image);
-      const compactList = filtered.filter((p) => !p.image);
-
-      shotCount.textContent = `${withImages.length} projects`;
-      compactCount.textContent = `${compactList.length} projects`;
-
-      visualGrid.innerHTML = withImages.map((p) => `
-        <article class="card">
-          <div class="card-shot" onclick="openLightbox('${p.image}')">
-            <img src="${p.image}" alt="${p.name}" loading="lazy" />
-            <span class="shot-hint">🔍 ZOOM</span>
-          </div>
-          <div class="card-top">
-            <div class="card-title"><span>${p.icon}</span> ${p.name}</div>
-            ${p.featured ? `<span class="tag amber">FLAGSHIP</span>` : ""}
-          </div>
-          <p class="card-desc">${p[currentLang]}</p>
-          <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
-          <div class="card-footer">
-            ${p.demo ? `<a class="link-arrow" href="${p.demo}" target="_blank" rel="noopener">🚀 Live Demo ↗</a>` : `<span class="muted">${p.category.toUpperCase()}</span>`}
-            <a class="link-arrow" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-      `).join("");
-
-      compactGrid.innerHTML = compactList.map((p) => `
-        <a class="compact-row" href="${p.repo}" target="_blank" rel="noopener">
-          <div class="compact-head">
-            <span class="compact-name">${p.icon} ${p.name}</span>
-            <span class="link-arrow" style="font-family:var(--mono);font-size:11px;">↗</span>
-          </div>
-          <div class="compact-desc">${p[currentLang]}</div>
-          <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
-        </a>
-      `).join("");
     }
 
-    document.querySelectorAll(".pill-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeCat = btn.dataset.cat;
-        renderProjects();
+    function renderArchive() {
+      const { escapeHtml, formatDate, getLang } = window.GoblinSite;
+      const lang = getLang();
+      const q = query.trim().toLowerCase();
+
+      const filtered = allRepos.filter((r) => {
+        if (activeLang !== "ALL" && (r.language || "Other") !== activeLang) return false;
+        if (!q) return true;
+        const hay = `${r.name} ${r.description} ${r.language} ${(r.topics || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
       });
+
+      document.getElementById("resultCount").textContent =
+        lang === "en" ? `${filtered.length} of ${allRepos.length} repos` : `Показано ${filtered.length} из ${allRepos.length}`;
+
+      const head = `
+        <div class="repo-row repo-row-head">
+          <span>${lang === "en" ? "Repository" : "Репозиторий"}</span>
+          <span>${lang === "en" ? "Description" : "Описание"}</span>
+          <span>${lang === "en" ? "Language" : "Язык"}</span>
+          <span>${lang === "en" ? "Updated" : "Обновлён"}</span>
+          <span style="text-align:right;">${lang === "en" ? "Links" : "Ссылки"}</span>
+        </div>
+      `;
+
+      const rows = filtered.map((r) => {
+        const demo = r.homepage && r.homepage.startsWith("http")
+          ? `<a class="link-inline" href="${escapeHtml(r.homepage)}" target="_blank" rel="noopener">Demo ↗</a>`
+          : "";
+        return `
+          <div class="repo-row">
+            <div><a class="repo-name" href="${escapeHtml(r.html_url)}" target="_blank" rel="noopener">${escapeHtml(r.name)}</a></div>
+            <div class="repo-desc">${escapeHtml(r.description || "—")}</div>
+            <div class="repo-meta">${escapeHtml(r.language || "—")}</div>
+            <div class="repo-meta">${escapeHtml(formatDate(r.pushed_at))}</div>
+            <div class="repo-actions">
+              ${demo}
+              <a class="link-inline" href="${escapeHtml(r.html_url)}" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("repoList").innerHTML = head + (rows || `<div class="repo-row"><span class="repo-meta">${lang === "en" ? "Nothing matched." : "Ничего не найдено."}</span></div>`);
+    }
+
+    async function loadProjects(force = false) {
+      const st = document.getElementById("syncStatus");
+      st.textContent = "Syncing with GitHub...";
+      const { repos, fallback } = await window.GoblinSite.fetchGitHubRepos(force);
+      allRepos = repos;
+      st.textContent = fallback
+        ? `Offline snapshot (${repos.length} repos)`
+        : `Live · ${repos.length} public repos`;
+      window.GoblinSite.renderFlagshipsInto(document.getElementById("flagshipGrid"), allRepos, 6);
+      buildLangFilters();
+      renderArchive();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      loadProjects(false);
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        query = e.target.value;
+        renderArchive();
+      });
+      document.getElementById("refreshBtn").addEventListener("click", () => loadProjects(true));
     });
 
-    searchEl.addEventListener("input", renderProjects);
-    window.onLangChange = renderProjects;
-    document.addEventListener("DOMContentLoaded", renderProjects);
+    window.addEventListener("goblin:langchange", () => {
+      if (!allRepos.length) return;
+      window.GoblinSite.renderFlagshipsInto(document.getElementById("flagshipGrid"), allRepos, 6);
+      buildLangFilters();
+      renderArchive();
+    });
   </script>
 </body>
 </html>

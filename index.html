@@ -3,106 +3,97 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Goblin-Inc // Systems, Desktop &amp; AI Developer</title>
-  <meta name="description" content="Goblin-Inc (Oleg) — Linux, Python, C++17, Rust & Java developer. Native-hybrid desktop apps, GPU terminal emulator, AI DevTools, security auditors & Forge mods." />
-  <meta property="og:title" content="Goblin-Inc // Developer Portfolio" />
-  <meta property="og:description" content="31 engineering projects: PromptForge, Gob-Inc-shell (C++17 OpenGL3), Screen Overlay Translator (Rust), FaSI, SlateBrow, NetPulse & more." />
+  <title>Goblin-Inc — Systems, AppSec &amp; Desktop Tools</title>
+  <meta name="description" content="Goblin-Inc — indie systems, AppSec & desktop developer. SecDeck, Project Atlas, SubGuard, PromptForge, Gob-Inc-shell (C++17), Screen Overlay Translator (Rust)." />
+  <meta property="og:title" content="Goblin-Inc — Systems & AppSec Portfolio" />
+  <meta property="og:description" content="Zero-cloud AppSec hubs, GPU terminal emulators, static code visualizers, and native Linux desktop tooling." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://goblin-inc.github.io/" />
-  <meta property="og:image" content="https://goblin-inc.github.io/assets/screenshots/promptforge_preview.png" />
-  <meta name="theme-color" content="#09090b" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-mark">&gt;_</span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-square"></span>
         <span>Goblin-Inc</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav">
         <a class="active" href="index.html" data-ru="Главная" data-en="Home">Главная</a>
         <a href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
         <a href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
-        <a href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a href="approach.html" data-ru="Подход" data-en="Approach">Подход</a>
         <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
-        <div class="nav-actions">
-          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
-          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        <div class="nav-controls">
+          <button id="themeToggle" class="ctrl-btn" title="Toggle Theme">LIGHT</button>
+          <button id="langToggle" class="ctrl-btn" title="Switch Language">EN</button>
         </div>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main class="container">
     <section class="hero">
       <div>
-        <div class="status-pill">
-          <span class="status-dot"></span>
-          <span data-ru="Открыт к проектам и Middle-задачам" data-en="Open to projects & Middle engineering roles">Открыт к проектам и Middle-задачам</span>
-        </div>
-        <h1>
-          <span data-ru="Создаю быстрые " data-en="Building fast ">Создаю быстрые </span>
-          <span class="gradient-text" data-ru="системы, десктоп и AI-инструменты" data-en="systems, desktop & AI tools">системы, десктоп и AI-инструменты</span>
+        <div class="eyebrow" data-ru="Systems · AppSec · Desktop" data-en="Systems · AppSec · Desktop">Systems · AppSec · Desktop</div>
+        <h1 data-ru="Локальные системы, инструменты ИБ и быстрый софт под Linux." data-en="Local-first systems, AppSec tooling & fast native software.">
+          Локальные системы, инструменты ИБ и быстрый софт под Linux.
         </h1>
-        <p class="hero-sub" data-ru="Разработчик под Linux (Arch / Wayland), Python, C++17, Rust и Java. Пишу нативно-гибридные приложения, эмуляторы терминалов, КБ-аудиторы, AI DevTools и клиент-серверные моды." data-en="Linux (Arch / Wayland), Python, C++17, Rust & Java developer. Crafting native-hybrid desktop apps, terminal emulators, security auditors, AI DevTools, and client-server mods.">
-          Разработчик под Linux (Arch / Wayland), Python, C++17, Rust и Java. Пишу нативно-гибридные приложения, эмуляторы терминалов, КБ-аудиторы, AI DevTools и клиент-серверные моды.
+        <p class="hero-sub" data-ru="Пишу нативно-гибридные десктопные утилиты, локальные хабы кибербезопасности, визуализаторы кода и системные инструменты на Python, C++17, Rust и Vanilla JS — без облачной зависимости и лишнего шума." data-en="Building native-hybrid desktop utilities, zero-cloud cybersecurity hubs, static code visualizers, and Linux systems tools in Python, C++17, Rust, and Vanilla JS.">
+          Пишу нативно-гибридные десктопные утилиты, локальные хабы кибербезопасности, визуализаторы кода и системные инструменты на Python, C++17, Rust и Vanilla JS — без облачной зависимости и лишнего шума.
         </p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="projects.html" data-ru="🚀 Все 32 проекта" data-en="🚀 All 32 Projects">🚀 Все 32 проекта</a>
-          <a class="btn" href="https://goblin-inc.github.io/Project-Atlas/" target="_blank" rel="noopener" data-ru="✦ Project Atlas Demo ↗" data-en="✦ Project Atlas Demo ↗">✦ Project Atlas Demo ↗</a>
+        <div class="actions">
+          <a class="btn btn-primary" href="projects.html" data-ru="Все проекты (GitHub Sync)" data-en="All Projects (GitHub Sync)">Все проекты (GitHub Sync)</a>
+          <a class="btn" href="https://goblin-inc.github.io/Project-Atlas/" target="_blank" rel="noopener">Project Atlas Demo ↗</a>
+          <a class="btn" href="https://goblin-inc.github.io/SubGuard/" target="_blank" rel="noopener">SubGuard Demo ↗</a>
           <a class="btn" data-link="github" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn" data-link="tgDirect" target="_blank" rel="noopener">Telegram (@FxtTUNE)</a>
         </div>
       </div>
 
-      <div class="terminal-card">
-        <div class="term-bar">
-          <div class="term-dots"><i></i><i></i><i></i></div>
-          <span>goblin@arch — kitty (wayland)</span>
+      <aside class="spec-sheet" aria-label="Profile Spec Sheet">
+        <div class="spec-head">
+          <span>SPEC // GOBLIN-INC</span>
+          <span class="spec-live"><i></i> LIVE SYNC</span>
         </div>
-        <div id="termBody" class="term-body"></div>
-        <div class="term-chips">
-          <button class="term-chip" data-cmd="whoami">whoami</button>
-          <button class="term-chip" data-cmd="stack">cat stack.txt</button>
-          <button class="term-chip" data-cmd="flagships">ls ./flagships</button>
-          <button class="term-chip" data-cmd="clear">clear</button>
+        <div class="spec-row">
+          <div class="spec-k" data-ru="Фокус" data-en="Focus">Фокус</div>
+          <div class="spec-v" data-ru="AppSec, Пентест, Системка, Desktop" data-en="AppSec, Pentesting, Systems, Desktop">AppSec, Пентест, Системка, Desktop</div>
         </div>
-      </div>
-    </section>
-
-    <section class="stats-grid">
-      <div class="stat-card">
-        <div class="stat-num">32</div>
-        <div class="stat-label" data-ru="Проектов в портфолио" data-en="Projects in Portfolio">Проектов в портфолио</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">2+</div>
-        <div class="stat-label" data-ru="Года активной разработки" data-en="Years of Active Coding">Года активной разработки</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">6</div>
-        <div class="stat-label" data-ru="Языков: Python · C++ · Rust · JS · Java · Lua" data-en="Languages: Python · C++ · Rust · JS · Java · Lua">Языков: Python · C++ · Rust · JS · Java · Lua</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">10</div>
-        <div class="stat-label" data-ru="Флагманов с живыми скриншотами" data-en="Flagships with Live Previews">Флагманов с живыми скриншотами</div>
-      </div>
+        <div class="spec-row">
+          <div class="spec-k" data-ru="Стек" data-en="Stack">Стек</div>
+          <div class="spec-v">Python · C++17 · Rust · JS · Java</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-k" data-ru="Среда" data-en="OS">Среда</div>
+          <div class="spec-v">Arch (Hyprland) · Parrot OS (Niri)</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-k" data-ru="Репозитории" data-en="Repos">Репозитории</div>
+          <div class="spec-v" id="specRepoCount" style="font-family:var(--mono);">—</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-k" data-ru="Последний релиз" data-en="Latest">Последний релиз</div>
+          <div class="spec-v" id="specLatestRepo" style="font-family:var(--mono);">SecDeck</div>
+        </div>
+      </aside>
     </section>
 
     <section class="section">
-      <div class="section-title">
-        <h2 data-ru="Флагманские проекты" data-en="Flagship Projects">Флагманские проекты</h2>
-        <a class="link-arrow" href="projects.html" data-ru="Смотреть весь каталог (32) →" data-en="Browse all 32 projects →">Смотреть весь каталог (32) →</a>
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">01 // Flagships</div>
+          <h2 data-ru="Избранные проекты" data-en="Selected Works">Избранные проекты</h2>
+        </div>
+        <a class="link-inline" href="projects.html" data-ru="Открыть живой каталог GitHub →" data-en="Open live GitHub index →">Открыть живой каталог GitHub →</a>
       </div>
-      <div id="featuredGrid" class="cards-grid"></div>
+      <div id="featuredGrid" class="flagship-grid"></div>
     </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
-      <span>© 2026 Goblin-Inc · Obsidian Forge / Studio Parchment</span>
+      <span>© 2026 Goblin-Inc · Auto-synced with GitHub API</span>
       <div class="footer-links">
         <a data-link="github" target="_blank" rel="noopener">GitHub</a>
         <a data-link="tgDirect" target="_blank" rel="noopener">@FxtTUNE</a>
@@ -113,70 +104,19 @@
 
   <script src="assets/js/site.js"></script>
   <script>
-    const termBody = document.getElementById("termBody");
-    const TERM_OUTPUT = {
-      whoami: [
-        "Goblin-Inc (Oleg) — Systems, Desktop & AI Tooling Developer",
-        "OS: Arch Linux (Hyprland) / Parrot OS (Niri Wayland)",
-        "TG: @FxtTUNE  |  Email: onosov.ferg@gmail.com"
-      ],
-      stack: [
-        "Core:    Python 3.10+, C++17, Rust, Java 17, Bash",
-        "UI/GPU:  PyQt6 / PySide6, Dear ImGui + OpenGL 3, Tauri v2, Canvas",
-        "Net/AI:  FastAPI, WebSockets, aiogram 3, Ollama, Tesseract OCR, SQLite"
-      ],
-      flagships: [
-        "drwxr-xr-x  Project-Atlas/              (JS · Canvas 60fps · Python)",
-        "drwxr-xr-x  PromptForge/                (Python · PySide6 · Ollama)",
-        "drwxr-xr-x  Gob-Inc-shell/              (C++17 · OpenGL3 · PTY)",
-        "drwxr-xr-x  screen-overlay-translator/  (Rust · Tauri v2 · OCR)",
-        "drwxr-xr-x  FaSI/                       (PyQt6 · libfasi_core.so)"
-      ]
-    };
-
-    function runTermCmd(cmd) {
-      if (cmd === "clear") { termBody.innerHTML = ""; return; }
-      const p = document.createElement("div");
-      p.className = "term-line";
-      p.innerHTML = `<span class="term-prompt">goblin@arch</span>:<span class="term-violet">~</span>$ <span class="term-accent">${cmd}</span>`;
-      termBody.appendChild(p);
-      (TERM_OUTPUT[cmd] || []).forEach((line) => {
-        const d = document.createElement("div");
-        d.className = "term-line";
-        d.textContent = line;
-        termBody.appendChild(d);
-      });
-      termBody.scrollTop = termBody.scrollHeight;
+    let cachedRepos = [];
+    async function loadHome() {
+      const { repos } = await window.GoblinSite.fetchGitHubRepos();
+      cachedRepos = repos;
+      const countEl = document.getElementById("specRepoCount");
+      const latestEl = document.getElementById("specLatestRepo");
+      if (countEl) countEl.textContent = `${repos.length} public`;
+      if (latestEl && repos[0]) latestEl.textContent = `${repos[0].name} (${window.GoblinSite.formatDate(repos[0].pushed_at)})`;
+      window.GoblinSite.renderFlagshipsInto(document.getElementById("featuredGrid"), repos, 6);
     }
-
-    document.querySelectorAll(".term-chip").forEach((b) => {
-      b.addEventListener("click", () => runTermCmd(b.dataset.cmd));
-    });
-
-    function renderFeatured() {
-      const grid = document.getElementById("featuredGrid");
-      const list = PROJECTS.filter((p) => p.featured).slice(0, 6);
-      grid.innerHTML = list.map((p) => `
-        <article class="card">
-          ${p.image ? `<div class="card-shot" onclick="openLightbox('${p.image}')"><img src="${p.image}" alt="${p.name}" loading="lazy" /><span class="shot-hint">🔍 ZOOM</span></div>` : ""}
-          <div class="card-top">
-            <div class="card-title"><span>${p.icon}</span> ${p.name}</div>
-          </div>
-          <p class="card-desc">${p[currentLang]}</p>
-          <div class="tags">${p.stack.map((t) => `<span class="tag ${p.tagClass}">${t}</span>`).join("")}</div>
-          <div class="card-footer">
-            ${p.demo ? `<a class="link-arrow" href="${p.demo}" target="_blank" rel="noopener">🚀 Live Demo ↗</a>` : `<span class="muted">Goblin-Inc</span>`}
-            <a class="link-arrow" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-      `).join("");
-    }
-
-    window.onLangChange = renderFeatured;
-    document.addEventListener("DOMContentLoaded", () => {
-      runTermCmd("whoami");
-      runTermCmd("flagships");
-      renderFeatured();
+    document.addEventListener("DOMContentLoaded", loadHome);
+    window.addEventListener("goblin:langchange", () => {
+      if (cachedRepos.length) window.GoblinSite.renderFlagshipsInto(document.getElementById("featuredGrid"), cachedRepos, 6);
     });
   </script>
 </body>

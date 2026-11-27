@@ -3,115 +3,73 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Подход к работе // Goblin-Inc</title>
+  <title>Подход // Goblin-Inc</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-mark">&gt;_</span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-square"></span>
         <span>Goblin-Inc</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav">
         <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
         <a href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
         <a href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
-        <a class="active" href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a class="active" href="approach.html" data-ru="Подход" data-en="Approach">Подход</a>
         <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
-        <div class="nav-actions">
-          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
-          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        <div class="nav-controls">
+          <button id="themeToggle" class="ctrl-btn" title="Toggle Theme">LIGHT</button>
+          <button id="langToggle" class="ctrl-btn" title="Switch Language">EN</button>
         </div>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main class="container">
     <header class="page-header">
-      <h1 data-ru="Мой подход к разработке" data-en="My Engineering Approach">Мой подход к разработке</h1>
-      <p data-ru="Принципы, по которым я проектирую архитектуру, пишу код и довожу идеи до рабочих релизов." data-en="The engineering principles behind how I architect software, write code, and ship reliable releases.">
-        Принципы, по которым я проектирую архитектуру, пишу код и довожу идеи до рабочих релизов.
+      <div class="eyebrow">03 // Engineering Principles</div>
+      <h1 data-ru="Подход к разработке" data-en="Engineering Approach">Подход к разработке</h1>
+      <p data-ru="Четыре принципа, на которых строятся мои инструменты — от локальных AppSec-комбайнов до нативных десктопных приложений." data-en="Four principles behind the tools I build — from local-first AppSec hubs to native desktop utilities.">
+        Четыре принципа, на которых строятся мои инструменты — от локальных AppSec-комбайнов до нативных десктопных приложений.
       </p>
     </header>
 
-    <section class="section" style="padding-top: 8px;">
-      <div class="cards-grid">
-        <article class="card">
-          <div class="card-title">⚡ <span data-ru="Нативная скорость там, где она важна" data-en="Native Speed Where It Counts">Нативная скорость там, где она важна</span></div>
-          <p class="card-desc" data-ru="Не боюсь спускаться на уровень ниже: если Python-приложению нужно мгновенное кэширование — выношу ядро в C++17 (libfasi_core.so). Если нужен оверлей с нулевым весом — пишу на Rust + Tauri." data-en="I pick the right abstraction level: when a Python app needs native speed, I build a C++17 shared library (libfasi_core.so); when footprint matters, I reach for Rust + Tauri.">
-            Не боюсь спускаться на уровень ниже: если Python-приложению нужно мгновенное кэширование — выношу ядро в C++17 (libfasi_core.so). Если нужен оверлей с нулевым весом — пишу на Rust + Tauri.
+    <section class="section">
+      <div class="cols-2">
+        <article class="panel">
+          <div class="panel-num">PRINCIPLE / 01</div>
+          <h3 data-ru="Локальность и приватность по умолчанию" data-en="Local-First & Zero-Upload">Локальность и приватность по умолчанию</h3>
+          <p data-ru="Чувствительные данные — выписки, токены, исходники, биометрия — не должны уходить в сторонние облака. Если задачу можно решить локально на машине пользователя (как в SecDeck и SubGuard), она решается локально." data-en="Sensitive data — bank exports, JWTs, source code, biometrics — shouldn't be shipped to random clouds. If it can run strictly on the user's machine (SecDeck, SubGuard), it runs locally.">
+            Чувствительные данные — выписки, токены, исходники, биометрия — не должны уходить в сторонние облака. Если задачу можно решить локально на машине пользователя (как в SecDeck и SubGuard), она решается локально.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">🧩 <span data-ru="Чистое разделение и минимум зависимостей" data-en="Clean Modules & Minimal Bloat">Чистое разделение и минимум зависимостей</span></div>
-          <p class="card-desc" data-ru="Отделяю бизнес-логику от интерфейса. В PromptForge и SecretScan всё ядро работает на стандартной библиотеке Python — легко тестировать, поддерживать и запускать на любой системе." data-en="I keep core logic decoupled from UI. In PromptForge and SecretScan, the entire core runs on the Python standard library — making it trivial to test, audit, and deploy anywhere.">
-            Отделяю бизнес-логику от интерфейса. В PromptForge и SecretScan всё ядро работает на стандартной библиотеке Python — легко тестировать, поддерживать и запускать на любой системе.
+        <article class="panel">
+          <div class="panel-num">PRINCIPLE / 02</div>
+          <h3 data-ru="Лёгкость вместо Electron-монстров" data-en="Lean & Fast Over Bloat">Лёгкость вместо Electron-монстров</h3>
+          <p data-ru="Утилита должна открываться за миллисекунды, а не съедать 600 МБ оперативной памяти. Поэтому я выбираю нативные связки: C++17 + OpenGL, Rust + Tauri v2, системный WebView или чистый Vanilla JS." data-en="A daily utility should open in milliseconds, not eat 600 MB of RAM. I prefer lean stacks: C++17 + OpenGL, Rust + Tauri v2, native WebView, or dependency-free Vanilla JS.">
+            Утилита должна открываться за миллисекунды, а не съедать 600 МБ оперативной памяти. Поэтому я выбираю нативные связки: C++17 + OpenGL, Rust + Tauri v2, системный WebView или чистый Vanilla JS.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">🛡️ <span data-ru="Безопасность по умолчанию" data-en="Security by Default">Безопасность по умолчанию</span></div>
-          <p class="card-desc" data-ru="Секреты только в .env с проверкой через SecretScan перед пушем, защита серверных контейнеров от дюпа (LockedChestMenu), изоляция процессов в Bubblewrap и безопасные .bak-бэкапы при патчинге конфигов." data-en="Secrets live strictly in .env (verified with SecretScan before pushing), tamper-proof server containers, Bubblewrap isolation, and automatic .bak backups before modifying user configs.">
-            Секреты только в .env с проверкой через SecretScan перед пушем, защита серверных контейнеров от дюпа (LockedChestMenu), изоляция процессов в Bubblewrap и безопасные .bak-бэкапы при патчинге конфигов.
+        <article class="panel">
+          <div class="panel-num">PRINCIPLE / 03</div>
+          <h3 data-ru="Безопасность до релиза" data-en="Threat Modeling First">Безопасность до релиза</h3>
+          <p data-ru="Перед тем как выпустить фичу, я проверяю её глазами атакующего: можно ли обойти проверку, подменить плагин, перебрать PIN или вытащить секреты. Карантин SHA-256, rate-limiting и шифрование закладываются в архитектуру сразу." data-en="Before shipping a feature, I look at it like an attacker: can someone bypass it, tamper with a plugin, brute-force a PIN, or leak secrets? SHA-256 quarantine, rate limiting, and encryption are built in from day one.">
+            Перед тем как выпустить фичу, я проверяю её глазами атакующего: можно ли обойти проверку, подменить плагин, перебрать PIN или вытащить секреты. Карантин SHA-256, rate-limiting и шифрование закладываются в архитектуру сразу.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">📦 <span data-ru="Доводить до готового продукта" data-en="Ship Complete Products">Доводить до готового продукта</span></div>
-          <p class="card-desc" data-ru="Код не заканчивается на «у меня работает». Делаю кросс-дистрибутивные установщики (Arch pacman + Debian apt), .deb-пакеты, юнит-тесты, скриншоты и документацию сразу на английском и русском." data-en="Work doesn't stop at 'works on my machine'. I build universal installers (Arch pacman + Debian apt), .deb packages, unit tests, screenshots, and bilingual EN/RU docs.">
-            Код не заканчивается на «у меня работает». Делаю кросс-дистрибутивные установщики (Arch pacman + Debian apt), .deb-пакеты, юнит-тесты, скриншоты и документацию сразу на английском и русском.
+        <article class="panel">
+          <div class="panel-num">PRINCIPLE / 04</div>
+          <h3 data-ru="Доводить до рабочего результата" data-en="Ship Complete Tools">Доводить до рабочего результата</h3>
+          <p data-ru="Инструмент считается готовым, когда его может запустить другой человек: с понятным README, рабочим установщиком или Live Demo, тестами и без танцев с бубном." data-en="A tool isn't done until someone else can run it cleanly — with clear docs, working launchers or live demos, automated tests, and zero guesswork.">
+            Инструмент считается готовым, когда его может запустить другой человек: с понятным README, рабочим установщиком или Live Demo, тестами и без танцев с бубном.
           </p>
         </article>
-
-        <article class="card">
-          <div class="card-title">🔍 <span data-ru="Искать первопричину, а не костыль" data-en="Fix Root Causes, Not Symptoms">Искать первопричину, а не костыль</span></div>
-          <p class="card-desc" data-ru="Если приложение не стартует на Wayland — проверяю ldd, протокол GLFW 3.4, флаги WebKitGTK и XDG-приоритеты, а не просто переустанавливаю систему." data-en="When something breaks on Wayland, I inspect ldd, GLFW 3.4 backends, WebKitGTK flags, and XDG overrides to solve the actual root cause cleanly.">
-            Если приложение не стартует на Wayland — проверяю ldd, протокол GLFW 3.4, флаги WebKitGTK и XDG-приоритеты, а не просто переустанавливаю систему.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-title">🔥 <span data-ru="Делать инструменты для себя" data-en="Dogfooding Everything">Делать инструменты для себя</span></div>
-          <p class="card-desc" data-ru="Лучший контроль качества — пользоваться своим софтом каждый день. Так сразу находятся неудобные мелочи, лаги и крайние случаи." data-en="The best QA is using your own tools every day. Real daily usage immediately exposes UX friction, latency bottlenecks, and edge cases.">
-            Лучший контроль качества — пользоваться своим софтом каждый день. Так сразу находятся неудобные мелочи, лаги и крайние случаи.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top: 0;">
-      <div class="section-title">
-        <h2 data-ru="Цикл работы над проектом" data-en="Project Delivery Pipeline">Цикл работы над проектом</h2>
-      </div>
-      <div class="pipeline">
-        <div class="step-box">
-          <div class="step-num">01 / IDEA</div>
-          <h4 data-ru="Боль и задача" data-en="Real Pain Point">Боль и задача</h4>
-          <p data-ru="Определяю конкретную задачу, ограничения и минимальный MVP." data-en="Define the exact problem, constraints, and tight MVP scope.">Определяю конкретную задачу, ограничения и минимальный MVP.</p>
-        </div>
-        <div class="step-box">
-          <div class="step-num">02 / ARCH</div>
-          <h4 data-ru="Архитектура" data-en="Architecture">Архитектура</h4>
-          <p data-ru="Разделяю ядро, UI, хранилище и выбираю оптимальный стек." data-en="Separate core, UI, and storage; pick the right stack.">Разделяю ядро, UI, хранилище и выбираю оптимальный стек.</p>
-        </div>
-        <div class="step-box">
-          <div class="step-num">03 / BUILD</div>
-          <h4 data-ru="Реализация" data-en="Implementation">Реализация</h4>
-          <p data-ru="Чистый модульный код с обработкой ошибок и кросс-совместимостью." data-en="Clean modular code with error handling and Wayland/X11 care.">Чистый модульный код с обработкой ошибок и кросс-совместимостью.</p>
-        </div>
-        <div class="step-box">
-          <div class="step-num">04 / AUDIT</div>
-          <h4 data-ru="Тесты и КБ" data-en="Test & Audit">Тесты и КБ</h4>
-          <p data-ru="Юнит-тесты, проверка на Arch/Debian и аудит через SecretScan." data-en="Unit tests, Arch/Debian verification, and SecretScan audit.">Юнит-тесты, проверка на Arch/Debian и аудит через SecretScan.</p>
-        </div>
-        <div class="step-box">
-          <div class="step-num">05 / SHIP</div>
-          <h4 data-ru="Релиз" data-en="Package & Ship">Релиз</h4>
-          <p data-ru="Сборка .deb/бинарников, install.sh и двуязычный README." data-en=".deb/binary releases, install.sh, and bilingual EN/RU docs.">Сборка .deb/бинарников, install.sh и двуязычный README.</p>
-        </div>
       </div>
     </section>
   </main>

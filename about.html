@@ -8,114 +8,125 @@
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-mark">&gt;_</span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-square"></span>
         <span>Goblin-Inc</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav">
         <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
         <a href="projects.html" data-ru="Проекты" data-en="Projects">Проекты</a>
         <a class="active" href="about.html" data-ru="О себе и Стек" data-en="About & Stack">О себе и Стек</a>
-        <a href="approach.html" data-ru="Подход к работе" data-en="Approach">Подход к работе</a>
+        <a href="approach.html" data-ru="Подход" data-en="Approach">Подход</a>
         <a href="contact.html" data-ru="Связь" data-en="Contact">Связь</a>
-        <div class="nav-actions">
-          <button id="themeToggle" class="icon-btn" title="Toggle Theme">☀</button>
-          <button id="langToggle" class="icon-btn" title="Switch Language">EN</button>
+        <div class="nav-controls">
+          <button id="themeToggle" class="ctrl-btn" title="Toggle Theme">LIGHT</button>
+          <button id="langToggle" class="ctrl-btn" title="Switch Language">EN</button>
         </div>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main class="container">
     <header class="page-header">
-      <h1 data-ru="О себе и мой стек" data-en="About Me & Tech Stack">О себе и мой стек</h1>
-      <p data-ru="Занимаюсь разработкой более 2 лет. Люблю стык системного Linux-программирования, быстрых десктопных интерфейсов, прикладной кибербезопасности и AI-инструментов." data-en="Coding actively for 2+ years at the intersection of Linux systems programming, fast desktop UIs, practical cybersecurity, and AI developer tooling.">
-        Занимаюсь разработкой более 2 лет. Люблю стык системного Linux-программирования, быстрых десктопных интерфейсов, прикладной кибербезопасности и AI-инструментов.
+      <div class="eyebrow">02 // Profile</div>
+      <h1 data-ru="О себе и стек" data-en="About & Tech Stack">О себе и стек</h1>
+      <p data-ru="Разработка на стыке системного Linux-программирования, прикладной информационной безопасности (AppSec / пентест), быстрых десктоп-интерфейсов и локальных инструментов." data-en="Building at the intersection of Linux systems programming, practical cybersecurity (AppSec / pentesting), fast desktop interfaces, and local-first tools.">
+        Разработка на стыке системного Linux-программирования, прикладной информационной безопасности (AppSec / пентест), быстрых десктоп-интерфейсов и локальных инструментов.
       </p>
     </header>
 
-    <section class="section" style="padding-top: 8px;">
-      <div class="cards-grid">
-        <article class="card">
-          <div class="card-title">👨‍💻 <span data-ru="Кто я" data-en="Who I Am">Кто я</span></div>
-          <p class="card-desc" data-ru="Меня зовут Олег (Goblin-Inc). Я проектирую и довожу до релиза полноценные инструменты, которыми пользуюсь сам каждый день: собственный GPU-терминал, браузер, оверлей-поисковик, OCR-переводчик, КБ-аудиторы и серверные RPG-моды." data-en="I'm Oleg (Goblin-Inc). I design and ship complete tools I actually use daily: a custom GPU terminal emulator, minimalist browser, instant image overlay, Rust OCR translator, security auditors, and multiplayer RPG mods.">
-            Меня зовут Олег (Goblin-Inc). Я проектирую и довожу до релиза полноценные инструменты, которыми пользуюсь сам каждый день: собственный GPU-терминал, браузер, оверлей-поисковик, OCR-переводчик, КБ-аудиторы и серверные RPG-моды.
+    <section class="section">
+      <div class="cols-2">
+        <article class="panel">
+          <div class="panel-num">01 / WHO</div>
+          <h3 data-ru="Профиль разработчика" data-en="Developer Profile">Профиль разработчика</h3>
+          <p data-ru="Goblin-Inc — инди-разработчик системных и защитных инструментов. Проектирую и довожу до релиза программы, которыми реально пользуюсь сам: локальный AppSec-хаб SecDeck, GPU-терминал на C++17, Rust OCR-оверлей, визуализатор архитектуры Project Atlas и приватные веб-утилиты." data-en="Goblin-Inc — indie systems and security tools developer. I design and ship software I actually use daily: the SecDeck AppSec workstation, a C++17 GPU terminal, Rust OCR overlay, Project Atlas dependency visualizer, and privacy-first web tools.">
+            Goblin-Inc — инди-разработчик системных и защитных инструментов. Проектирую и довожу до релиза программы, которыми реально пользуюсь сам: локальный AppSec-хаб SecDeck, GPU-терминал на C++17, Rust OCR-оверлей, визуализатор архитектуры Project Atlas и приватные веб-утилиты.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">🐧 <span data-ru="Рабочая среда" data-en="Daily Environment">Рабочая среда</span></div>
-          <p class="card-desc" data-ru="Живу в Linux: Arch Linux (Hyprland / Omarchy) на основном ПК и Debian/Parrot OS с Niri (Wayland) на ноутбуке. Свой кастомный Kitty, Fuzzel, IPC-демоны, systemd-сервисы и скрипты автоматизации." data-en="Daily Linux driver: Arch Linux (Hyprland) on desktop and Debian/Parrot OS with Niri (Wayland) on laptop — powered by custom Kitty, Fuzzel applets, IPC daemons, and systemd services.">
-            Живу в Linux: Arch Linux (Hyprland / Omarchy) на основном ПК и Debian/Parrot OS с Niri (Wayland) на ноутбуке. Свой кастомный Kitty, Fuzzel, IPC-демоны, systemd-сервисы и скрипты автоматизации.
+        <article class="panel">
+          <div class="panel-num">02 / ENVIRONMENT</div>
+          <h3 data-ru="Рабочая среда Linux" data-en="Daily Linux Environment">Рабочая среда Linux</h3>
+          <p data-ru="Основная система — Arch Linux (Hyprland / Omarchy) на десктопе и Parrot OS с Wayland-композитором Niri на ноутбуке. Свои IPC-демоны, плагины статус-бара, systemd-сервисы и скрипты автоматизации." data-en="Daily Linux driver: Arch Linux (Hyprland / Omarchy) on desktop and Parrot OS with the Niri Wayland compositor on laptop — powered by custom IPC daemons, bar plugins, and systemd services.">
+            Основная система — Arch Linux (Hyprland / Omarchy) на десктопе и Parrot OS с Wayland-композитором Niri на ноутбуке. Свои IPC-демоны, плагины статус-бара, systemd-сервисы и скрипты автоматизации.
           </p>
         </article>
       </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
-      <div class="section-title">
-        <h2 data-ru="Технический стек" data-en="Technical Stack">Технический стек</h2>
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Technical Specification</div>
+          <h2 data-ru="Стек технологий" data-en="Technical Stack">Стек технологий</h2>
+        </div>
       </div>
-      <div class="cards-grid">
-        <article class="card">
-          <div class="card-title">⚙️ <span data-ru="Языки" data-en="Languages">Языки</span></div>
-          <div class="tags">
-            <span class="tag amber">Python 3.10+</span>
-            <span class="tag teal">C++17</span>
-            <span class="tag teal">Rust</span>
-            <span class="tag amber">Java 17</span>
-            <span class="tag">Bash</span>
-            <span class="tag">JS / HTML / CSS</span>
+
+      <div class="cols-2">
+        <article class="panel">
+          <div class="panel-num">STACK / 01</div>
+          <h3 data-ru="Языки программирования" data-en="Programming Languages">Языки программирования</h3>
+          <div class="tag-row" style="margin-top:12px;">
+            <span class="chip">Python 3.12</span>
+            <span class="chip">C++17</span>
+            <span class="chip">Rust</span>
+            <span class="chip">JavaScript (ES)</span>
+            <span class="chip">Java 17</span>
+            <span class="chip">Bash / Shell</span>
+            <span class="chip">Lua</span>
           </div>
-          <p class="card-desc" data-ru="Умею комбинировать языки в одном продукте: например, PyQt6 + нативная библиотека C++17 через ctypes или Rust-бэкенд + лёгкий веб-интерфейс." data-en="Comfortable blending languages in one product — e.g. PyQt6 + native C++17 shared libraries via ctypes, or Rust backends with lightweight UIs.">
-            Умею комбинировать языки в одном продукте: например, PyQt6 + нативная библиотека C++17 через ctypes или Rust-бэкенд + лёгкий веб-интерфейс.
+          <p data-ru="Комбинирую языки под задачу: Python + нативное C++17 ядро (.so), Rust + Tauri v2, или чистый Vanilla JS без тяжёлых фреймворков." data-en="Picking the right tool for the layer: Python + native C++17 shared libraries, Rust + Tauri v2, or zero-dependency Vanilla JS.">
+            Комбинирую языки под задачу: Python + нативное C++17 ядро (.so), Rust + Tauri v2, или чистый Vanilla JS без тяжёлых фреймворков.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">🎨 <span data-ru="Десктоп и UI" data-en="Desktop & UI">Десктоп и UI</span></div>
-          <div class="tags">
-            <span class="tag rose">PySide6 / PyQt6</span>
-            <span class="tag rose">QtWebEngine</span>
-            <span class="tag teal">Dear ImGui + OpenGL 3</span>
-            <span class="tag teal">Tauri v2</span>
-            <span class="tag">GLFW 3.4</span>
-            <span class="tag">QSS / Canvas</span>
+        <article class="panel">
+          <div class="panel-num">STACK / 02</div>
+          <h3 data-ru="Информационная безопасность и сети" data-en="Security & Networking">Информационная безопасность и сети</h3>
+          <div class="tag-row" style="margin-top:12px;">
+            <span class="chip">OWASP Top 10</span>
+            <span class="chip">AES-256-GCM / HMAC</span>
+            <span class="chip">JWT / TLS Audits</span>
+            <span class="chip">POSIX PTY / VT100</span>
+            <span class="chip">TCP / Scapy</span>
+            <span class="chip">FastAPI / WebSockets</span>
           </div>
-          <p class="card-desc" data-ru="От безрамочных оверлеев и кастомных стилей QSS до GPU-рендеринга на OpenGL 3 и интерактивных Canvas-дашбордов." data-en="From frameless overlays and custom QSS themes to OpenGL 3 GPU rendering and interactive Canvas dashboards.">
-            От безрамочных оверлеев и кастомных стилей QSS до GPU-рендеринга на OpenGL 3 и интерактивных Canvas-дашбордов.
+          <p data-ru="Статический анализ секретов и уязвимостей, криптографическая защита данных на диске, моделирование угроз, сетевые аудиторы и локальные песочницы." data-en="Static secret & vulnerability auditing, encryption at rest, threat modeling, network scanners, and quarantined plugin execution.">
+            Статический анализ секретов и уязвимостей, криптографическая защита данных на диске, моделирование угроз, сетевые аудиторы и локальные песочницы.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">🛡️ <span data-ru="Системы, Сеть и КБ" data-en="Systems, Network & Security">Системы, Сеть и КБ</span></div>
-          <div class="tags">
-            <span class="tag teal">POSIX PTY / VT100</span>
-            <span class="tag teal">Wayland / X11</span>
-            <span class="tag teal">Bubblewrap</span>
-            <span class="tag amber">FastAPI / WebSockets</span>
-            <span class="tag">SQLite</span>
-            <span class="tag">Scapy / ARP / TCP</span>
-            <span class="tag">dpkg / pacman</span>
+        <article class="panel">
+          <div class="panel-num">STACK / 03</div>
+          <h3 data-ru="Десктоп и графика" data-en="Desktop & Graphics">Десктоп и графика</h3>
+          <div class="tag-row" style="margin-top:12px;">
+            <span class="chip">OpenGL 3 / GLFW</span>
+            <span class="chip">Dear ImGui</span>
+            <span class="chip">PyQt6 / PySide6</span>
+            <span class="chip">Tauri v2 / WebView2</span>
+            <span class="chip">HTML5 Canvas 2D</span>
+            <span class="chip">Wayland / X11</span>
           </div>
-          <p class="card-desc" data-ru="Сетевой аудит, песочницы на namespaces, парсинг терминальных протоколов, асинхронные сервисы, боты на aiogram 3 и сборка .deb-пакетов." data-en="Network auditing, namespace sandboxes, terminal protocol parsing, async services, aiogram 3 bots, and Linux packaging.">
-            Сетевой аудит, песочницы на namespaces, парсинг терминальных протоколов, асинхронные сервисы, боты на aiogram 3 и сборка .deb-пакетов.
+          <p data-ru="Быстрые оверлеи без Electron-тяжеловесности, GPU-рендеринг терминала, 60 FPS Canvas-графы и нативные окна под Linux и Windows." data-en="Fast overlays without Electron bloat, OpenGL terminal rendering, 60 FPS Canvas graphs, and native desktop apps on Linux and Windows.">
+            Быстрые оверлеи без Electron-тяжеловесности, GPU-рендеринг терминала, 60 FPS Canvas-графы и нативные окна под Linux и Windows.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-title">🧠 <span data-ru="AI и Моддинг" data-en="AI & Game Modding">AI и Моддинг</span></div>
-          <div class="tags">
-            <span class="tag rose">Ollama / Local LLMs</span>
-            <span class="tag rose">Prompt Engineering</span>
-            <span class="tag rose">Tesseract OCR</span>
-            <span class="tag amber">Minecraft Forge 1.20.1</span>
-            <span class="tag amber">Gradle</span>
+        <article class="panel">
+          <div class="panel-num">STACK / 04</div>
+          <h3 data-ru="AI-инструменты и геймдев" data-en="AI Tooling & GameDev">AI-инструменты и геймдев</h3>
+          <div class="tag-row" style="margin-top:12px;">
+            <span class="chip">Ollama / Local LLMs</span>
+            <span class="chip">OpenCV / ONNX</span>
+            <span class="chip">Tesseract OCR</span>
+            <span class="chip">Minecraft Forge 1.20.1</span>
+            <span class="chip">SQLite / pytest</span>
           </div>
-          <p class="card-desc" data-ru="Локальные LLM-пайплайны, компиляторы промптов, мультимодальные боты, а также клиент-серверные и pure server-side моды под Forge." data-en="Local LLM pipelines, prompt compilers, multimodal bots, plus full client-server and server-side Minecraft Forge mods.">
-            Локальные LLM-пайплайны, компиляторы промптов, мультимодальные боты, а также клиент-серверные и pure server-side моды под Forge.
+          <p data-ru="Локальные AI-воркфлоу, компьютерное зрение (YuNet + SFace ONNX), автотесты и клиент-серверные RPG-моды." data-en="Local AI workflows, CPU computer vision (YuNet + SFace ONNX), automated testing, and client-server RPG game mods.">
+            Локальные AI-воркфлоу, компьютерное зрение (YuNet + SFace ONNX), автотесты и клиент-серверные RPG-моды.
           </p>
         </article>
       </div>
