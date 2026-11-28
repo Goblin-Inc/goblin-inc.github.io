@@ -111,7 +111,7 @@
       const countEl = document.getElementById("specRepoCount");
       const latestEl = document.getElementById("specLatestRepo");
       if (countEl) countEl.textContent = `${repos.length} public`;
-      if (latestEl && repos[0]) latestEl.textContent = `${repos[0].name} (${window.GoblinSite.formatDate(repos[0].pushed_at)})`;
+      if (latestEl && repos[0]) latestEl.textContent = `${repos[0].name} (${window.GoblinSite.formatDate(repos[0].created_at || repos[0].pushed_at)})`;
       window.GoblinSite.renderFlagshipsInto(document.getElementById("featuredGrid"), repos, 6);
     }
     document.addEventListener("DOMContentLoaded", loadHome);

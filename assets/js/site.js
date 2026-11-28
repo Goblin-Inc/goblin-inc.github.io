@@ -6,7 +6,7 @@ const SITE_CONFIG = {
   tgDirect: "https://t.me/FxtTUNE",
   tgHandle: "@FxtTUNE",
   email: "onosov.ferg@gmail.com",
-  cacheKey: "goblin_inc_repos_v2",
+  cacheKey: "goblin_inc_repos_v3",
   cacheTtlMs: 30 * 60 * 1000, // 30 minutes
   hiddenRepos: new Set(["Goblin-Inc", "goblin-inc.github.io"]),
   flagships: [
@@ -60,18 +60,18 @@ const SITE_CONFIG = {
     },
     "screen-overlay-translator": {
       domain: "RUST / OCR",
-      ru: "Сверхбыстрый экранный OCR + AI-переводчик поверх игр, манги и приложений на Rust, Tauri v2 и Tesseract.",
-      en: "Fast live screen OCR & AI translation overlay rendered directly over games, manga and desktop apps with Rust, Tauri v2 & Tesseract.",
+      ru: "Кроссплатформенный экранный OCR + AI-переводчик поверх игр, манги и приложений (Windows 10/11 & Linux, v2.0) на Rust, Tauri v2 и Tesseract.",
+      en: "Cross-platform live screen OCR & AI translation overlay for games, manga and desktop apps (Windows 10/11 & Linux, v2.0) built with Rust, Tauri v2 & Tesseract.",
     },
   },
   // Offline/rate-limit fallback so the page is NEVER empty
   fallbackRepos: [
-    { name: "SecDeck", description: "Zero-cloud native Cybersecurity & AppSec desktop hub (Linux & Windows)", language: "Python", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/SecDeck", homepage: "", topics: ["appsec", "cybersecurity", "fastapi", "python"], license: { spdx_id: "MIT" }, pushed_at: "2026-11-27T09:26:07Z" },
-    { name: "Project-Atlas", description: "Explore any codebase as a living interactive 60 FPS constellation universe", language: "JavaScript", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/Project-Atlas", homepage: "https://goblin-inc.github.io/Project-Atlas/", topics: ["architecture", "canvas", "static-analysis"], license: { spdx_id: "MIT" }, pushed_at: "2026-11-24T11:53:09Z" },
-    { name: "SubGuard", description: "100% client-side, zero-upload subscription & money leak detector (CSV / PDF / Ctrl+V)", language: "JavaScript", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/SubGuard", homepage: "https://goblin-inc.github.io/SubGuard/", topics: ["privacy", "pwa", "zero-upload"], license: { spdx_id: "MIT" }, pushed_at: "2026-11-24T18:51:51Z" },
-    { name: "PromptForge", description: "System Prompt Studio & One-Click Auto-Deployer for Ollama, Claude Code, Antigravity, Codex, and Cursor", language: "Python", stargazers_count: 1, html_url: "https://github.com/Goblin-Inc/PromptForge", homepage: "", topics: ["ai", "developer-tools", "python"], license: { spdx_id: "MIT" }, pushed_at: "2026-11-24T19:54:20Z" },
-    { name: "Gob-Inc-shell", description: "GPU-accelerated terminal emulator in C++17, OpenGL 3, Dear ImGui & POSIX PTY", language: "C++", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/Gob-Inc-shell", homepage: "", topics: ["cpp17", "opengl", "terminal-emulator"], license: { spdx_id: "MIT" }, pushed_at: "2026-11-24T19:56:25Z" },
-    { name: "screen-overlay-translator", description: "Fast screen OCR & AI overlay translator built with Rust, Tauri v2 and Tesseract", language: "Rust", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/screen-overlay-translator", homepage: "", topics: ["rust", "tauri", "ocr"], license: { spdx_id: "MIT" }, pushed_at: "2026-11-24T19:54:46Z" },
+    { name: "SecDeck", description: "Zero-cloud native Cybersecurity & AppSec desktop hub (Linux & Windows)", language: "Python", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/SecDeck", homepage: "", topics: ["appsec", "cybersecurity", "fastapi", "python"], license: { spdx_id: "MIT" }, created_at: "2026-11-27T08:52:07Z", pushed_at: "2026-11-27T09:26:07Z" },
+    { name: "SubGuard", description: "100% client-side, zero-upload subscription & money leak detector (CSV / PDF / Ctrl+V)", language: "JavaScript", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/SubGuard", homepage: "https://goblin-inc.github.io/SubGuard/", topics: ["privacy", "pwa", "zero-upload"], license: { spdx_id: "MIT" }, created_at: "2026-11-24T18:39:55Z", pushed_at: "2026-11-24T18:51:51Z" },
+    { name: "Project-Atlas", description: "Explore any codebase as a living interactive 60 FPS constellation universe", language: "JavaScript", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/Project-Atlas", homepage: "https://goblin-inc.github.io/Project-Atlas/", topics: ["architecture", "canvas", "static-analysis"], license: { spdx_id: "MIT" }, created_at: "2026-11-24T11:45:04Z", pushed_at: "2026-11-24T11:53:09Z" },
+    { name: "PromptForge", description: "System Prompt Studio & One-Click Auto-Deployer for Ollama, Claude Code, Antigravity, Codex, and Cursor", language: "Python", stargazers_count: 1, html_url: "https://github.com/Goblin-Inc/PromptForge", homepage: "", topics: ["ai", "developer-tools", "python"], license: { spdx_id: "MIT" }, created_at: "2026-11-16T15:50:55Z", pushed_at: "2026-11-24T19:54:20Z" },
+    { name: "screen-overlay-translator", description: "Cross-platform screen OCR & AI overlay translator (Windows 10/11 & Linux, v2.0) built with Rust, Tauri v2 and Tesseract", language: "Rust", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/screen-overlay-translator", homepage: "", topics: ["rust", "tauri", "ocr"], license: { spdx_id: "MIT" }, created_at: "2026-11-13T16:54:01Z", pushed_at: "2026-11-27T10:15:14Z" },
+    { name: "Gob-Inc-shell", description: "GPU-accelerated terminal emulator in C++17, OpenGL 3, Dear ImGui & POSIX PTY", language: "C++", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/Gob-Inc-shell", homepage: "", topics: ["cpp17", "opengl", "terminal-emulator"], license: { spdx_id: "MIT" }, created_at: "2026-11-13T09:04:17Z", pushed_at: "2026-11-24T19:56:25Z" },
   ],
 };
 
@@ -126,36 +126,47 @@ function bindLinksAndCopy() {
   });
 }
 
+function sortReposByCreatedDesc(list) {
+  return [...list].sort((a, b) => {
+    const da = a.created_at || a.pushed_at || "";
+    const db = b.created_at || b.pushed_at || "";
+    return db.localeCompare(da);
+  });
+}
+
 async function fetchGitHubRepos(forceRefresh = false) {
   if (!forceRefresh) {
     try {
       const cached = JSON.parse(localStorage.getItem(SITE_CONFIG.cacheKey) || "null");
       if (cached && Array.isArray(cached.repos) && (Date.now() - cached.ts) < SITE_CONFIG.cacheTtlMs) {
-        return { repos: cached.repos, fromCache: true };
+        return { repos: sortReposByCreatedDesc(cached.repos), fromCache: true };
       }
     } catch (_) {}
   }
 
   try {
     const res = await fetch(
-      `https://api.github.com/users/${SITE_CONFIG.username}/repos?per_page=100&sort=updated`,
+      `https://api.github.com/users/${SITE_CONFIG.username}/repos?per_page=100&sort=created&direction=desc`,
       { headers: { Accept: "application/vnd.github+json" } }
     );
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw = await res.json();
-    const cleaned = raw
-      .filter((r) => !r.fork && !SITE_CONFIG.hiddenRepos.has(r.name))
-      .map((r) => ({
-        name: r.name,
-        description: r.description || "",
-        language: r.language || "Other",
-        stargazers_count: r.stargazers_count || 0,
-        html_url: r.html_url,
-        homepage: (r.homepage || "").trim(),
-        topics: Array.isArray(r.topics) ? r.topics : [],
-        license: r.license ? { spdx_id: r.license.spdx_id } : null,
-        pushed_at: r.pushed_at || "",
-      }));
+    const cleaned = sortReposByCreatedDesc(
+      raw
+        .filter((r) => !r.fork && !SITE_CONFIG.hiddenRepos.has(r.name))
+        .map((r) => ({
+          name: r.name,
+          description: r.description || "",
+          language: r.language || "Other",
+          stargazers_count: r.stargazers_count || 0,
+          html_url: r.html_url,
+          homepage: (r.homepage || "").trim(),
+          topics: Array.isArray(r.topics) ? r.topics : [],
+          license: r.license ? { spdx_id: r.license.spdx_id } : null,
+          created_at: r.created_at || "",
+          pushed_at: r.pushed_at || "",
+        }))
+    );
     localStorage.setItem(SITE_CONFIG.cacheKey, JSON.stringify({ ts: Date.now(), repos: cleaned }));
     return { repos: cleaned, fromCache: false };
   } catch (_) {
@@ -164,11 +175,11 @@ async function fetchGitHubRepos(forceRefresh = false) {
       if (snap.ok) {
         const list = await snap.json();
         if (Array.isArray(list) && list.length) {
-          return { repos: list, fallback: true };
+          return { repos: sortReposByCreatedDesc(list), fallback: true };
         }
       }
     } catch (_) {}
-    return { repos: SITE_CONFIG.fallbackRepos, fallback: true };
+    return { repos: sortReposByCreatedDesc(SITE_CONFIG.fallbackRepos), fallback: true };
   }
 }
 

@@ -137,7 +137,7 @@
           <span>${lang === "en" ? "Repository" : "Репозиторий"}</span>
           <span>${lang === "en" ? "Description" : "Описание"}</span>
           <span>${lang === "en" ? "Language" : "Язык"}</span>
-          <span>${lang === "en" ? "Updated" : "Обновлён"}</span>
+          <span>${lang === "en" ? "Created" : "Создан"}</span>
           <span style="text-align:right;">${lang === "en" ? "Links" : "Ссылки"}</span>
         </div>
       `;
@@ -151,7 +151,7 @@
             <div><a class="repo-name" href="${escapeHtml(r.html_url)}" target="_blank" rel="noopener">${escapeHtml(r.name)}</a></div>
             <div class="repo-desc">${escapeHtml(r.description || "—")}</div>
             <div class="repo-meta">${escapeHtml(r.language || "—")}</div>
-            <div class="repo-meta">${escapeHtml(formatDate(r.pushed_at))}</div>
+            <div class="repo-meta">${escapeHtml(formatDate(r.created_at || r.pushed_at))}</div>
             <div class="repo-actions">
               ${demo}
               <a class="link-inline" href="${escapeHtml(r.html_url)}" target="_blank" rel="noopener">Code ↗</a>

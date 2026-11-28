@@ -18,8 +18,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p assets/data
-          gh api "users/Goblin-Inc/repos?per_page=100&sort=updated" \
-            --jq '[.[] | select(.fork == false and .name != "Goblin-Inc" and .name != "goblin-inc.github.io") | {name, description: (.description // ""), language: (.language // "Other"), stargazers_count, html_url, homepage: (.homepage // ""), topics: (.topics // []), license: (if .license then {spdx_id: .license.spdx_id} else null end), pushed_at}]' \
+          gh api "users/Goblin-Inc/repos?per_page=100&sort=created&direction=desc" \
+            --jq '[.[] | select(.fork == false and .name != "Goblin-Inc" and .name != "goblin-inc.github.io") | {name, description: (.description // ""), language: (.language // "Other"), stargazers_count, html_url, homepage: (.homepage // ""), topics: (.topics // []), license: (if .license then {spdx_id: .license.spdx_id} else null end), created_at, pushed_at}]' \
             > assets/data/repos.json
       - name: Commit snapshot if changed
         run: |
