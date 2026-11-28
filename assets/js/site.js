@@ -6,18 +6,19 @@ const SITE_CONFIG = {
   tgDirect: "https://t.me/FxtTUNE",
   tgHandle: "@FxtTUNE",
   email: "onosov.ferg@gmail.com",
-  cacheKey: "goblin_inc_repos_v3",
+  cacheKey: "goblin_inc_repos_v4",
   cacheTtlMs: 30 * 60 * 1000, // 30 minutes
   hiddenRepos: new Set(["Goblin-Inc", "goblin-inc.github.io"]),
   flagships: [
+    "NoI-Null",
     "SecDeck",
-    "Project-Atlas",
     "SubGuard",
+    "Project-Atlas",
     "PromptForge",
-    "Gob-Inc-shell",
     "screen-overlay-translator",
   ],
   screenshots: {
+    "NoI-Null": "assets/screenshots/noi_null_preview.png",
     "SecDeck": "assets/screenshots/secdeck_preview.png",
     "Project-Atlas": "assets/screenshots/project_atlas_preview.jpg",
     "SubGuard": "assets/screenshots/subguard_preview.jpg",
@@ -33,6 +34,11 @@ const SITE_CONFIG = {
   },
   // Curated bilingual subtitles for the 6 flagships (fallback + richer RU copy)
   curatedCopy: {
+    "NoI-Null": {
+      domain: "E2EE / APPSEC",
+      ru: "Анонимный zero-knowledge E2EE-мессенджер на Go & Wails v2 (Linux и Windows): Argon2id vault, криптоправа root, встроенный RAM-only авто-relay + LAN хост, E2EE-файлы (SHA-256), TTL и живой X-Ray инспектор.",
+      en: "Zero-knowledge E2EE anonymous messenger in Go & Wails v2 (Linux & Windows): Argon2id vault, cryptographic root capabilities, built-in RAM-only auto-relay + LAN host, E2EE files (SHA-256), TTL burn & live X-Ray inspector.",
+    },
     "SecDeck": {
       domain: "APPSEC / HUB",
       ru: "100% локальный десктопный комбайн по ИБ и AppSec (Linux & Windows): NetRadar, OWASP CodeAudit, AI Log Sanitizer, HostAudit, WebProbe, CryptoDeck и плагины с SHA-256 карантином.",
@@ -66,6 +72,7 @@ const SITE_CONFIG = {
   },
   // Offline/rate-limit fallback so the page is NEVER empty
   fallbackRepos: [
+    { name: "NoI-Null", description: "No I. Null. — Zero-Knowledge E2EE Messenger in Go & Wails with cryptographic root capabilities, compartmentalized storage, and live X-Ray wire inspector", language: "Go", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/NoI-Null", homepage: "", topics: ["golang", "e2ee", "appsec", "wails"], license: { spdx_id: "MIT" }, created_at: "2026-11-28T17:53:00Z", pushed_at: "2026-11-28T18:07:50Z" },
     { name: "SecDeck", description: "Zero-cloud native Cybersecurity & AppSec desktop hub (Linux & Windows)", language: "Python", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/SecDeck", homepage: "", topics: ["appsec", "cybersecurity", "fastapi", "python"], license: { spdx_id: "MIT" }, created_at: "2026-11-27T08:52:07Z", pushed_at: "2026-11-27T09:26:07Z" },
     { name: "SubGuard", description: "100% client-side, zero-upload subscription & money leak detector (CSV / PDF / Ctrl+V)", language: "JavaScript", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/SubGuard", homepage: "https://goblin-inc.github.io/SubGuard/", topics: ["privacy", "pwa", "zero-upload"], license: { spdx_id: "MIT" }, created_at: "2026-11-24T18:39:55Z", pushed_at: "2026-11-24T18:51:51Z" },
     { name: "Project-Atlas", description: "Explore any codebase as a living interactive 60 FPS constellation universe", language: "JavaScript", stargazers_count: 0, html_url: "https://github.com/Goblin-Inc/Project-Atlas", homepage: "https://goblin-inc.github.io/Project-Atlas/", topics: ["architecture", "canvas", "static-analysis"], license: { spdx_id: "MIT" }, created_at: "2026-11-24T11:45:04Z", pushed_at: "2026-11-24T11:53:09Z" },
